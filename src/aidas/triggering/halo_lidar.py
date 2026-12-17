@@ -60,7 +60,9 @@ def make_scan_file(elevations, azimuths,
     speed_el_encoded = int(el_speed * (EL_COUNTS_PER_ROT / 360.))
     clockwise = True
     no_points = len(azimuths) * len(elevations)
-    with open(out_file_name, 'w') as output:
+    # The CSM format uses CRLF. Disable Windows newline translation because
+    # each line below already includes an explicit ``\r\n`` terminator.
+    with open(out_file_name, 'w', newline='') as output:
         if dyn_csm is False:
             output.write('%d\r\n' % repeat)
             output.write('%d\r\n' % no_points)
