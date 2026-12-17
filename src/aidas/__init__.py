@@ -1,7 +1,7 @@
 """Top-level package for Argonne AI-Driven Adaptive Sampling System."""
 
 
-__version__ = '0.6.0'
+__version__ = '1.0.1'
 __author__ = """Robert Jackson, Bhupendra Raut, Seongha Park, Troy Arcomano, Scott Collis"""
 
 
